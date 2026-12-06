@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>컷 체이스 (CUT CHASE)</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0e0e0e; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    display: block; outline: none; touch-action: none;
+    user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+    box-shadow: 0 0 48px rgba(0,0,0,.65);
+  }
+  noscript { color: #eee; font: 16px sans-serif; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0" aria-label="컷 체이스 게임 화면"></canvas>
+<noscript>이 게임은 자바스크립트가 필요합니다.</noscript>
+<script src="props.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
